@@ -4,6 +4,10 @@
 
 **Time:** 60 minutes | **Cost:** about $0.04 an hour | **Built with:** Azure portal, Virtual Network, NSGs, Linux VMs
 
+## Video walkthrough
+
+Watch the video recording [here](ADD-LOOM-LINK).
+
 ## Why it matters
 
 An ecommerce business needs customers to reach its website, but never its customer database. Separating the two keeps the database off the internet, even if the web server is attacked.
