@@ -6,7 +6,7 @@
 
 ## Video walkthrough
 
-Watch the video recording [here](ADD-LOOM-LINK).
+Watch the 4-minute video walkthrough [here](https://www.loom.com/share/f6ffba0c1bf541deb4ca3fdaeb760608).
 
 ## Why it matters
 
