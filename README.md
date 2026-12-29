@@ -1,4 +1,4 @@
-# Secure two-tier network on Azure
+# LAB 02: Build a Secure 2-Tier App
 
 **Goal:** put a web server on the internet while keeping the database server private.
 
