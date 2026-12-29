@@ -12,9 +12,19 @@ Watch the video recording [here](ADD-LOOM-LINK).
 
 An ecommerce business needs customers to reach its website, but never its customer database. Separating the two keeps the database off the internet, even if the web server is attacked.
 
+## Key services
+
+| Service | What it is | Why it keeps us secure |
+| --- | --- | --- |
+| Virtual network (VNet) | A private, isolated network in Azure | The internet cannot reach resources inside it unless you allow it |
+| Subnet | A smaller segment of the VNet | Separates the public web server from the private database server |
+| Network security group (NSG) | A list of inbound and outbound firewall rules | Controls who can reach each server and who is denied |
+
 ## Architecture
 
 ![A subscription holds a resource group and a virtual network with two subnets. The public subnet has a web server with a public IP. The private subnet has a database server with no public IP that accepts traffic only from the web subnet.](images/architecture.png)
+
+For each server I asked two questions: **who needs to reach it, and who must not?**
 
 **Key decision:** Azure lets everything inside a virtual network talk by default. Allowing the web subnet was not enough, so I also denied everything else.
 
@@ -31,7 +41,7 @@ An ecommerce business needs customers to reach its website, but never its custom
 3. **Deploy the database server.** Create `vm-db-01` in `snet-db` with the same image, size and SSH key. Set **Public IP** and **Public inbound ports** to **None**.
    *Why: with no public IP, there is no direct path from the internet.*
 
-4. **Test the connection.** SSH into the web server and ping the database server.
+4. **Test the connection.** Connect to the web server over SSH, a secure command line for Linux servers, then ping the database server.
 
    ```bash
    ssh -i key-lab02.pem azureuser@<web-public-ip>
